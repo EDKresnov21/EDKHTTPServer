@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "MiniServer.WebServer/1.0.0": {
+        "dependencies": {
+          "MiniServer.HTTP": "1.0.0"
+        },
+        "runtime": {
+          "MiniServer.WebServer.dll": {}
+        }
+      },
+      "MiniServer.HTTP/1.0.0": {
+        "runtime": {
+          "MiniServer.HTTP.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MiniServer.WebServer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MiniServer.HTTP/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

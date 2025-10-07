@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniServer.WebServer", "MiniServer.WebServer\MiniServer.WebServer.csproj", "{AD8F8E90-ECBE-4AF0-8771-F8E18C6F26FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniServer.HTTP", "MiniServer.HTTP\MiniServer.HTTP.csproj", "{6407641E-C200-4921-B2EF-0FF603910F85}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiniServer.Demo", "MiniServer.Demo\MiniServer.Demo.csproj", "{3D63B384-EE60-40DD-86DA-5E5DC1E603A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD8F8E90-ECBE-4AF0-8771-F8E18C6F26FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD8F8E90-ECBE-4AF0-8771-F8E18C6F26FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD8F8E90-ECBE-4AF0-8771-F8E18C6F26FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD8F8E90-ECBE-4AF0-8771-F8E18C6F26FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6407641E-C200-4921-B2EF-0FF603910F85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6407641E-C200-4921-B2EF-0FF603910F85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6407641E-C200-4921-B2EF-0FF603910F85}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6407641E-C200-4921-B2EF-0FF603910F85}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D63B384-EE60-40DD-86DA-5E5DC1E603A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D63B384-EE60-40DD-86DA-5E5DC1E603A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D63B384-EE60-40DD-86DA-5E5DC1E603A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D63B384-EE60-40DD-86DA-5E5DC1E603A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

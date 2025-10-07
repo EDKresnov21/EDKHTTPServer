@@ -1,0 +1,15 @@
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\bin\Debug\net9.0\MiniServer.WebServer.deps.json
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\bin\Debug\net9.0\MiniServer.WebServer.dll
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\bin\Debug\net9.0\MiniServer.WebServer.pdb
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\bin\Debug\net9.0\MiniServer.HTTP.dll
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\bin\Debug\net9.0\MiniServer.HTTP.pdb
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\obj\Debug\net9.0\MiniServer.WebServer.csproj.AssemblyReference.cache
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\obj\Debug\net9.0\MiniServer.WebServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\obj\Debug\net9.0\MiniServer.WebServer.AssemblyInfoInputs.cache
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\obj\Debug\net9.0\MiniServer.WebServer.AssemblyInfo.cs
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\obj\Debug\net9.0\MiniServer.WebServer.csproj.CoreCompileInputs.cache
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\obj\Debug\net9.0\MiniServ.DCC18C25.Up2Date
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\obj\Debug\net9.0\MiniServer.WebServer.dll
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\obj\Debug\net9.0\refint\MiniServer.WebServer.dll
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\obj\Debug\net9.0\MiniServer.WebServer.pdb
+C:\Users\Admin\RiderProjects\EDKHTTPS\MiniServer.WebServer\obj\Debug\net9.0\ref\MiniServer.WebServer.dll
